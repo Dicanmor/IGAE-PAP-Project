@@ -33,7 +33,7 @@ GitHub Actions (cron diario del 18 al 3)
 4. **Permisos:** Settings → Actions → General → *Workflow permissions* → **Read and write**.
 5. **Primera corrida de prueba:** pestaña Actions → *IGAE mensual* → *Run workflow*.
 
-Tu sitio queda en `https://<usuario>.github.io/<repo>/` (pestañas **Dashboard** y **Reportes**).
+El sitio queda en `https://dicanmor.github.io/IGAE-PAP-Project/` (pestañas **Dashboard** y **Reportes**).
 
 ## Uso local (Windows)
 ```powershell
@@ -53,7 +53,7 @@ Opciones útiles de `run_pipeline.py`: `--meses-atras 36` (más historial), `--r
 
 ## Notas importantes
 - **Reportes antiguos:** se generan con los datos vigentes cuando se crean; INEGI revisa cifras recientes, así que un reporte viejo no se reescribe solo (usa `--regenerar-todo` si quieres actualizarlos).
-- **API del BIE:** no se usó a propósito. El CSV de datos abiertos trae las 120 series en un archivo; la API pide una consulta + un ID por serie (120) y un token personal. Si el profe exige API, se agrega como otra fuente en `fetch_inegi.py` (cada persona necesita su token).
+- **API del BIE:** no se usó a propósito. El CSV de datos abiertos trae las 120 series en un archivo; la API pide una consulta + un ID por serie (120) y un token personal.
 - **Dashboard:** los datos viajan en `docs/data/data.json` (~360 KB); el navegador calcula cualquier mes sin servidor.
 
 ## Problemas comunes
